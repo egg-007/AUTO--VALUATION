@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TicketMatch</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <header>
+      <h1>TicketMatch</h1>
+
+      <nav>
+        <a href="#">Accueil</a>
+        <a href="#">Matchs</a>
+        <a href="#">Mes Réservations</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="prochain-match">
+        <h2>Prochain match</h2>
+        <p><strong>Ait Function vs Javaroot</strong></p>
+        <p>Date : 16 Mars 2025</p>
+        <p>Heure : 20h00</p>
+        <p>Stade : YouCode Fowara</p>
+      </section>
+
+      <section class="about">
+        <h2>À propos du club</h2>
+        <p>
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Numquam illo
+          eos corrupti debitis ipsum officiis deleniti architecto quae cum
+          temporibus id pariatur dolorem odit repellat error modi, quia,
+          quibusdam harum!
+        </p>
+      </section>
+      
+      <section class="reservation">
+        <h2>Réserver un ticket</h2>
+
+        <form>
+          <label for="nom">Nom complet</label>
+          <input type="text" id="nom" name="nom" required />
+
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required />
+
+          <label for="telephone">Teélephone</label>
+          <input type="tel" id="telephone" name="telephone" />
+
+          <label for="match">Match</label>
+          <select id="match" name="match">
+            <option>Ait function vs Javaroot — 15/03/2026</option>
+            <option>Ait function vs GenV — 22/03/2026</option>
+            <option>Ait function vs JavarGEEK — 06/04/2026</option>
+          </select>
+
+          <fieldset>
+            <legend>Catégorie de place</legend>
+
+            <input type="radio" id="tribune" name="categorie" value="tribune" />
+            <label for="tribune">Tribune</label>
+
+            <input type="radio" id="virage" name="categorie" value="virage" />
+            <label for="virage">Virage</label>
+
+            <input type="radio" id="pelouse" name="categorie" value="pelouse" />
+            <label for="pelouse">Pelouse</label>
+          </fieldset>
+
+          <label for="tickets">Nombre de tickets</label>
+          <input type="number" id="tickets" name="tickets" min="1" max="10" />
+
+          <label for="commentaire">Commentaire</label>
+          <textarea id="commentaire" name="commentaire"></textarea>
+
+          <label>
+            <input type="checkbox" required />
+            J'accepte les conditions générales
+          </label>
+
+          <button type="submit">Réserver mon ticket</button>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2025 FC VOID — Tous droits réservés</p>
+    </footer>
+  </body>
+</html>
